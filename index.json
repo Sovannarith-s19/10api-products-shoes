@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Air Zoom Pegasus",
+    "category": "Running Shoes",
+    "price": 120.00,
+    "brand": "Nike",
+    "stock": 25,
+    "size": [38, 39, 40, 41, 42],
+    "color": "Black",
+    "description": "Comfortable running shoes with responsive cushioning.",
+    "image": "https://static.vecteezy.com/system/resources/previews/043/241/942/non_2x/modern-athletic-shoes-for-men-on-transparent-background-png.png"
+  },
+  {
+    "id": 2,
+    "name": "Adidas Ultraboost 22",
+    "category": "Running Shoes",
+    "price": 180.00,
+    "brand": "Adidas",
+    "stock": 20,
+    "size": [39, 40, 41, 42, 43],
+    "color": "White",
+    "description": "Premium running shoes with Boost technology.",
+    "image": "https://static.vecteezy.com/system/resources/previews/035/966/614/non_2x/pair-of-shoes-on-transparent-background-sneakers-png.png"
+  },
+  {
+    "id": 3,
+    "name": "Puma RS-X",
+    "category": "Sneakers",
+    "price": 110.00,
+    "brand": "Puma",
+    "stock": 30,
+    "size": [38, 39, 40, 41],
+    "color": "Blue",
+    "description": "Stylish sneakers for everyday wear.",
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/055/554/819/small/blue-running-shoe-with-white-accents-isolated-on-transparent-background-png.png"
+  },
+  {
+    "id": 4,
+    "name": "Converse Chuck Taylor All Star",
+    "category": "Casual Shoes",
+    "price": 70.00,
+    "brand": "Converse",
+    "stock": 40,
+    "size": [37, 38, 39, 40, 41],
+    "color": "Red",
+    "description": "Classic canvas sneakers with timeless design.",
+    "image": "https://static.vecteezy.com/system/resources/previews/048/719/024/non_2x/men-s-brown-leather-shoes-on-transparent-background-free-png.png"
+  },
+  {
+    "id": 5,
+    "name": "Vans Old Skool",
+    "category": "Skate Shoes",
+    "price": 65.00,
+    "brand": "Vans",
+    "stock": 35,
+    "size": [38, 39, 40, 41, 42],
+    "color": "Black/White",
+    "description": "Durable skate shoes with iconic side stripe.",
+    "image": "https://png.pngtree.com/png-clipart/20240921/original/pngtree-white-shoes-beautiful-transparent-background-vector-png-image_16051232.png"
+  },
+  {
+    "id": 6,
+    "name": "New Balance 574",
+    "category": "Sneakers",
+    "price": 95.00,
+    "brand": "New Balance",
+    "stock": 28,
+    "size": [39, 40, 41, 42],
+    "color": "Gray",
+    "description": "Classic sneakers with great comfort and support.",
+    "image": "https://png.pngtree.com/png-vector/20231230/ourmid/pngtree-dropshipping-men-hole-sole-jogging-shoes-png-image_11389148.png"
+  },
+  {
+    "id": 7,
+    "name": "Reebok Nano X",
+    "category": "Training Shoes",
+    "price": 130.00,
+    "brand": "Reebok",
+    "stock": 22,
+    "size": [40, 41, 42, 43],
+    "color": "Green",
+    "description": "Perfect shoes for gym and training sessions.",
+    "image": "https://picsum.photos/id/27/300/300"
+  },
+  {
+    "id": 8,
+    "name": "Under Armour HOVR Phantom",
+    "category": "Running Shoes",
+    "price": 140.00,
+    "brand": "Under Armour",
+    "stock": 18,
+    "size": [39, 40, 41, 42],
+    "color": "Black",
+    "description": "High-tech running shoes with energy return.",
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/036/625/143/small/ai-generated-sports-shoes-for-the-future-running-shoes-for-the-future-isolated-on-transparent-background-free-png.png"
+  },
+  {
+    "id": 9,
+    "name": "Asics Gel-Kayano 28",
+    "category": "Running Shoes",
+    "price": 160.00,
+    "brand": "Asics",
+    "stock": 20,
+    "size": [40, 41, 42, 43],
+    "color": "Blue",
+    "description": "Stability running shoes with GEL cushioning.",
+    "image": "https://static.vecteezy.com/system/resources/previews/043/344/974/non_2x/high-performance-basketball-shoes-on-transparent-background-png.png"
+  },
+  {
+    "id": 10,
+    "name": "Fila Disruptor II",
+    "category": "Sneakers",
+    "price": 85.00,
+    "brand": "Fila",
+    "stock": 26,
+    "size": [38, 39, 40, 41],
+    "color": "White",
+    "description": "Chunky sneakers with bold design.",
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/043/345/024/small/unmatched-design-in-basketball-footgear-on-transparent-background-png.png"
+  }
+]
